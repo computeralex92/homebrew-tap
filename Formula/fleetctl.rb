@@ -1,8 +1,8 @@
 class Fleetctl < Formula
   desc "Command-line interface for Fleet Device Management"
   homepage "https://fleetdm.com"
-  url "https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.0/fleetctl_v5.0.0_macos.tar.gz"
-  sha256 "b05de792e59bb72cdf61f5eb6a9771adc473d7fa47930aeb8d12946da06306ff"
+  url "https://github.com/fleetdm/fleet/releases/download/fleet-v5.0.1/fleetctl_v5.0.1_macos.tar.gz"
+  sha256 "769250f7557dbd877d9d767221e80d3b2d6877c55b9ddd2cc00f85e1dd975a1e"
   license "MIT"
 
   livecheck do
